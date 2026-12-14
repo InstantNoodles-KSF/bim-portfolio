@@ -1,0 +1,33 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F5F5F5"/>
+  <rect x="40" y="50" width="720" height="500" fill="#FFFFFF" stroke="#D9D9D9"/>
+  <text x="68" y="88" font-family="monospace" font-size="12" font-weight="bold" fill="#1A202C">REVIT SHEET // UNIT TYPOLOGY &amp; AREA SCHEDULE (1,126 UNITS)</text>
+  <!-- Unit Plan Box -->
+  <rect x="70" y="115" width="320" height="270" fill="#F7FAFC" stroke="#2D3748" stroke-width="2"/>
+  <line x1="70" y1="240" x2="240" y2="240" stroke="#2D3748" stroke-width="2"/>
+  <line x1="240" y1="115" x2="240" y2="385" stroke="#2D3748" stroke-width="2"/>
+  <line x1="240" y1="265" x2="390" y2="265" stroke="#2D3748" stroke-width="2"/>
+  <text x="120" y="182" font-family="monospace" font-size="11" fill="#4A5568">LIVING / DINING</text>
+  <text x="120" y="315" font-family="monospace" font-size="11" fill="#4A5568">MASTER SUITE</text>
+  <text x="272" y="192" font-family="monospace" font-size="11" fill="#4A5568">BEDROOM 02</text>
+  <text x="272" y="330" font-family="monospace" font-size="11" fill="#4A5568">KITCHEN / BATH</text>
+  <!-- Automated Schedule Table -->
+  <rect x="420" y="115" width="310" height="270" fill="#FFFFFF" stroke="#CBD5E0"/>
+  <rect x="420" y="115" width="310" height="30" fill="#1A202C"/>
+  <text x="434" y="134" font-family="monospace" font-size="10" fill="#FFFFFF">UNIT AREA SCHEDULE (AUTO)</text>
+  <g font-family="monospace" font-size="10" fill="#2D3748">
+    <text x="434" y="170">TYPE A1 (1+1R)</text><text x="580" y="170">450 SQFT</text><text x="665" y="170">284 NOS</text>
+    <line x1="420" y1="184" x2="730" y2="184" stroke="#EDF2F7"/>
+    <text x="434" y="208">TYPE B2 (2R)</text><text x="580" y="208">680 SQFT</text><text x="665" y="208">412 NOS</text>
+    <line x1="420" y1="222" x2="730" y2="222" stroke="#EDF2F7"/>
+    <text x="434" y="246">TYPE C1 (3R)</text><text x="580" y="246">920 SQFT</text><text x="665" y="246">290 NOS</text>
+    <line x1="420" y1="260" x2="730" y2="260" stroke="#EDF2F7"/>
+    <text x="434" y="284">TYPE D1 (3+1R)</text><text x="580" y="284">1,198 SQFT</text><text x="665" y="284">140 NOS</text>
+    <line x1="420" y1="300" x2="730" y2="300" stroke="#CBD5E0"/>
+    <text x="434" y="328" font-weight="bold">TOTAL UNITS</text><text x="665" y="328" font-weight="bold" fill="#C84B31">1,126</text>
+  </g>
+  <rect x="70" y="410" width="660" height="75" fill="#EDF2F7" stroke="#CBD5E0"/>
+  <text x="90" y="440" font-family="monospace" font-size="11" fill="#2D3748">KIARA BAY TOWNSHIP · 57 STOREYS · 40+ PODIUM &amp; SKY FACILITIES</text>
+  <text x="90" y="462" font-family="monospace" font-size="10" fill="#718096">REVIT WORKSET + TYPICAL GROUP PRODUCTION + BIM 360 ISSUE TRACKING</text>
+  <text x="68" y="530" font-family="monospace" font-size="10" fill="#718096">FIG 05-C // UNIT TYPOLOGY &amp; AUTOMATED SCHEDULE EXTRACTION</text>
+</svg>

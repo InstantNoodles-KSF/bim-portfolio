@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIM Portfolio — Senior BIM Engineer · CIC CCBC · BIM + AI + FDE</title>
+  <meta name="description" content="Architectural & Infrastructure BIM Portfolio for CIC Certified BIM Coordinator (CCBC) Certification and BIM + AI + FDE Engineering." />
+
+  <!-- Typography: Space Grotesk (Kinetic Display) + Inter (Editorial Body) + JetBrains Mono (Technical Metadata) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Scroll Progress Rail -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scrollProgressBar"></div>
+  </div>
+
+  <!-- Top Navigation -->
+  <header class="site-header">
+    <div class="container header-grid">
+      <a href="#top" class="brand" aria-label="Home">
+        <span class="brand__dot" aria-hidden="true"></span>
+        <span class="brand__name">YOUR NAME</span>
+        <span class="brand__sep">/</span>
+        <span class="brand__role">BIM + AI + FDE</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary Navigation">
+        <a href="#background" class="nav-link">Background</a>
+        <a href="#agenda" class="nav-link">Agenda</a>
+        <a href="#projects" class="nav-link">01 Projects</a>
+        <a href="#cic-matrix" class="nav-link">02 CIC Matrix</a>
+        <a href="#automation-lab" class="nav-link">03 AI + FDE</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="pill-toggle" id="cicModeToggle" aria-pressed="false" title="Highlight CIC Certified BIM Coordinator criteria">
+          <span class="pill-toggle__indicator" aria-hidden="true"></span>
+          <span>CIC Review Mode</span>
+        </button>
+        <button type="button" class="btn-print" id="printPortfolioBtn" title="Export A3 Landscape PDF via browser print">
+          A3 PDF
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- ACT 1: MONOGRAPH COVER — SINGLE FOCAL POINT -->
+    <section class="hero" aria-label="Portfolio Cover">
+      <div class="container hero__sheet">
+        <div class="hero__datum">
+          <span>Portfolio Dossier · 2026</span>
+          <span>Hong Kong &amp; Malaysia · CIC CCBC</span>
+        </div>
+
+        <div class="hero__focal">
+          <h1 class="hero__headline">
+            <span class="kinetic-line">
+              <span class="kinetic-line__inner" style="--delay: 0.04s">BIM Portfolio</span>
+            </span>
+            <span class="kinetic-line hero__subline">
+              <span class="kinetic-line__inner" style="--delay: 0.14s"><span class="hero__plus">+</span> AI &amp; FDE</span>
+            </span>
+          </h1>
+          <div class="hero__rule" aria-hidden="true"></div>
+          <p class="hero__thesis">
+            Multidisciplinary BIM coordination, computational Revit API tooling, and
+            Forward Deployed Engineering for strategic infrastructure and high-rise buildings.
+          </p>
+        </div>
+
+        <div class="hero__baseline">
+          <div class="hero__author">
+            <span class="hero__author-name">YOUR NAME</span>
+            <span class="hero__author-sep">&mdash;</span>
+            <span class="hero__author-role">Senior BIM Engineer (Stationed in Hong Kong)</span>
+          </div>
+          <a href="#background" class="hero__scroll-link">
+            <span>Author Background &amp; Agenda</span>
+            <span class="hero__scroll-arrow" aria-hidden="true">&darr;</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 2: AUTHOR BACKGROUND -->
+    <section id="background" class="section section--bordered">
+      <div class="container">
+        <div class="background-grid">
+          <div class="background-narrative reveal-up">
+            <span class="section-eyebrow">Author Background</span>
+            <h2 class="section-title">From Site Coordination to<br />Forward Deployed Engineering</h2>
+            <p class="lead-text">
+              Malaysian Senior BIM Engineer stationed in Hong Kong at <strong>T BIM</strong>
+              (previously <strong>Gammon Construction Limited</strong>, Civil Department BIM Team),
+              delivering <strong>ISO 19650</strong> coordination, As-Built LOD-G &amp; LOD-I handovers,
+              and multidisciplinary clash resolution across public mega-infrastructure and 57-storey
+              residential developments.
+            </p>
+            <p class="body-text">
+              Extending field-tested BIM delivery into <strong>AI and Forward Deployed Engineering (FDE)</strong>:
+              architecting internal <strong>pyRevit</strong> automation suites (<code>0 Zero.extension</code>),
+              migrating production tools to compiled <strong>C# Revit API</strong> add-ins, and embedding
+              agentic QA/QC checks directly inside engineering teams.
+            </p>
+          </div>
+
+          <dl class="background-ledger reveal-up" style="--stagger-delay: 0.1s">
+            <div class="ledger-row">
+              <dt>Current Role</dt>
+              <dd>Senior BIM Engineer · T BIM (Hong Kong)</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Prior Experience</dt>
+              <dd>Gammon Construction Limited · Civil Dept BIM Team</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Project Footprint</dt>
+              <dd>Hong Kong (HyD · CEDD · WKCDA) &amp; Malaysia (High-Rise)</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>Certification</dt>
+              <dd>CIC Certified BIM Coordinator (CCBC) Dossier</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>BIM &amp; CDE Stack</dt>
+              <dd>Revit · Navisworks Manage · Civil 3D · ReCap · ISO 19650 CDE</dd>
+            </div>
+            <div class="ledger-row">
+              <dt>AI &amp; FDE Stack</dt>
+              <dd>pyRevit · Python · C# (.NET Revit API) · Agentic Workflows</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ACT 3: PORTFOLIO AGENDA -->
+    <section id="agenda" class="section section--bordered">
+      <div class="container">
+        <div class="agenda-header reveal-up">
+          <div>
+            <span class="section-eyebrow">Portfolio Agenda</span>
+            <h2 class="section-title">Dossier Structure</h2>
+          </div>
+          <p class="agenda-header__note">
+            Organized into three progressive chapters—from verified site &amp; model deliverables
+            to statutory CIC assessment mapping and custom AEC software engineering.
+          </p>
+        </div>
+
+        <div class="agenda-list" role="navigation" aria-label="Portfolio Chapters">
+          <a href="#projects" class="agenda-item reveal-up" style="--stagger-delay: 0.04s">
+            <span class="agenda-item__num">01</span>
+            <div class="agenda-item__body">
+              <h3>Selected BIM Project Dossiers</h3>
+              <p>Multidisciplinary coordination, As-Built LOD-G &amp; LOD-I delivery, Point Cloud scanning, and 4D/5D BIM across Hong Kong infrastructure, cultural landmarks, and Malaysia high-rise towers.</p>
+            </div>
+            <div class="agenda-item__meta">
+              <span class="agenda-item__tag">05 Core Projects · Plates</span>
+              <span class="agenda-item__arrow" aria-hidden="true">&darr;</span>
+            </div>
+          </a>
+
+          <a href="#cic-matrix" class="agenda-item reveal-up" style="--stagger-delay: 0.1s">
+            <span class="agenda-item__num">02</span>
+            <div class="agenda-item__body">
+              <h3>CIC CCBC Competency Matrix</h3>
+              <p>Direct cross-mapping against Construction Industry Council practical assessment criteria: statutory BIM manuals (EMSD, HyD, ArchSD, CEDD, WKCDA), CDE workflows, and QA/QC audits.</p>
+            </div>
+            <div class="agenda-item__meta">
+              <span class="agenda-item__tag">04 Assessment Pillars</span>
+              <span class="agenda-item__arrow" aria-hidden="true">&darr;</span>
+            </div>
+          </a>
+
+          <a href="#automation-lab" class="agenda-item reveal-up" style="--stagger-delay: 0.16s">
+            <span class="agenda-item__num">03</span>
+            <div class="agenda-item__body">
+              <h3>BIM + AI + FDE Automation Lab</h3>
+              <p>Forward Deployed Engineering in practice: internal 0 Zero.extension productivity suite, pyRevit-to-C# Revit API add-in architecture, and AI-assisted model QA/QC workflows.</p>
+            </div>
+            <div class="agenda-item__meta">
+              <span class="agenda-item__tag">Revit API · C# · AI Agents</span>
+              <span class="agenda-item__arrow" aria-hidden="true">&darr;</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 01: SELECTED BIM PROJECTS -->
+    <section id="projects" class="section section--bordered">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Chapter 01 · Project Dossier</span>
+            <h2 class="section-title reveal-up">Selected BIM<br />Project Dossiers</h2>
+          </div>
+          <div class="section-header__right">
+            <p class="section-desc">
+              Structured to demonstrate hands-on <strong>CIC Certified BIM Coordinator (CCBC)</strong>
+              competencies—from BEP execution and federated model QA/QC to site-ready clash resolution.
+              Click any project to inspect the full technical dossier and screenshot plates.
+            </p>
+            <div class="filter-bar" role="tablist" aria-label="Filter projects">
+              <span class="filter-indicator" id="filterIndicator" aria-hidden="true"></span>
+              <button type="button" class="filter-btn is-active" data-filter="all">All (07)</button>
+              <button type="button" class="filter-btn" data-filter="hk">Hong Kong (05)</button>
+              <button type="button" class="filter-btn" data-filter="my">Malaysia (02)</button>
+              <button type="button" class="filter-btn" data-filter="infrastructure">Infrastructure</button>
+              <button type="button" class="filter-btn" data-filter="building">Cultural &amp; Building</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CIC Review Mode Callout Banner (Smoothly expands when toggled) -->
+        <div class="cic-banner-wrap" id="cicBannerWrap" aria-hidden="true">
+          <div class="cic-banner" id="cicBanner">
+            <div class="cic-banner__dot"></div>
+            <p>
+              <strong>CIC Review Mode Active:</strong> Highlighting BEP Compliance, ISO 19650 CDE Management,
+              Multidisciplinary Clash Detection, and QA/QC Deliverables across all projects.
+            </p>
+          </div>
+        </div>
+
+        <!-- Project Cards Grid (Rendered by app.js from data/projects.js) -->
+        <div class="projects-list" id="projectsGrid"></div>
+      </div>
+    </section>
+
+    <!-- SECTION 02: CIC CERTIFIED BIM COORDINATOR COMPETENCY MATRIX -->
+    <section id="cic-matrix" class="section section--bordered">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-eyebrow">Chapter 02 · Certification Alignment</span>
+            <h2 class="section-title reveal-up">CIC CCBC Competency<br />Matrix</h2>
+          </div>
+          <div class="section-header__right">
+            <p class="section-desc">
+              Direct cross-mapping between Construction Industry Council (CIC) practical BIM coordination
+              assessment criteria and verified project deliverables across Hong Kong and Malaysia.
+            </p>
+          </div>
+        </div>
+
+        <div class="matrix-grid">
+          <article class="matrix-card reveal-up" style="--stagger-delay: 0s">
+            <div class="matrix-card__top">
+              <span class="mono-index">C-01</span>
+              <span class="mono-tag">STATUTORY COMPLIANCE</span>
+            </div>
+            <h3>Multi-Authority BIM Standards</h3>
+            <p>
+              Audited BIM models for strict compliance against EMSD, HyD, ArchSD (Arch SDM),
+              CEDD, and WKCDA BIM Standard Manuals across geometry and asset metadata.
+            </p>
+            <div class="matrix-card__evidence">
+              <span class="mono-label">APPLIED ON</span>
+              <span>CKR BEM · WKCD L2 · WKCD ASB</span>
+            </div>
+          </article>
+
+          <article class="matrix-card reveal-up" style="--stagger-delay: 0.08s">
+            <div class="matrix-card__top">
+              <span class="mono-index">C-02</span>
+              <span class="mono-tag">LOD-I &amp; LOD-G</span>
+            </div>
+            <h3>As-Built &amp; Point Cloud Delivery</h3>
+            <p>
+              Delivered verified As-Built Modelling (LOD-I &amp; LOD-G) and integrated laser
+              Point Cloud Scanning with structural, tunnel, and civil Revit authoring.
+            </p>
+            <div class="matrix-card__evidence">
+              <span class="mono-label">APPLIED ON</span>
+              <span>CKR BEM · WKCD L2 · WKCD ASB · HSK C5</span>
+            </div>
+          </article>
+
+          <article class="matrix-card reveal-up" style="--stagger-delay: 0.16s">
+            <div class="matrix-card__top">
+              <span class="mono-index">C-03</span>
+              <span class="mono-tag">4D / 5D &amp; CLASH</span>
+            </div>
+            <h3>Clash Analysis, 4D &amp; 5D BIM</h3>
+            <p>
+              Executed multidisciplinary clash resolving, 2D drawing generation, 5D BIM
+              quantity/cost workflows, and 4D Method Statement Video production.
+            </p>
+            <div class="matrix-card__evidence">
+              <span class="mono-label">APPLIED ON</span>
+              <span>CKR BEM · HSK Contract 5 · ZIG</span>
+            </div>
+          </article>
+
+          <article class="matrix-card reveal-up" style="--stagger-delay: 0.24s">
+            <div class="matrix-card__top">
+              <span class="mono-index">C-04</span>
+              <span class="mono-tag">AUTOMATION &amp; FDE</span>
+            </div>
+            <h3>Workflow Script Development</h3>
+            <p>
+              Engineered custom pyRevit scripts (migrating to C# Revit API) and AI-assisted
+              utilities to automate model QA/QC and accelerate Civil BIM team production.
+            </p>
+            <div class="matrix-card__evidence">
+              <span class="mono-label">APPLIED ON</span>
+              <span>HSK Contract 5 · 0 Zero.extension</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 03: DARK CONTRAST BAND — BIM + AI + FDE AUTOMATION LAB -->
+    <section id="automation-lab" class="section section--dark">
+      <div class="container">
+        <div class="section-header section-header--dark">
+          <div>
+            <span class="section-eyebrow section-eyebrow--accent">Chapter 03 · Forward Deployed Engineering</span>
+            <h2 class="section-title reveal-up">BIM + AI + FDE<br />Automation Lab</h2>
+          </div>
+          <div class="section-header__right">
+            <p class="section-desc">
+              Transitioning from traditional BIM coordination to <strong>Forward Deployed Engineering (FDE)</strong>
+              for AEC: building production Revit tools, migrating Python/pyRevit extensions to compiled
+              <strong>C# Revit API Add-ins</strong>, and integrating AI agents into daily model QA/QC.
+            </p>
+          </div>
+        </div>
+
+        <div class="lab-grid">
+          <article class="lab-card lab-card--featured reveal-up" style="--stagger-delay: 0s">
+            <div class="lab-card__header">
+              <span class="mono-tag mono-tag--dark">FLAGSHIP TOOLKIT</span>
+              <span class="status-pill">ACTIVE &rarr; C# MIGRATION</span>
+            </div>
+            <h3>0 Zero.extension</h3>
+            <p class="lab-card__desc">
+              Custom internal pyRevit productivity suite built to eliminate repetitive BIM production
+              bottlenecks—featuring batch parameter auditing, automated sheet/view QA, and an embedded
+              AI agent helper. Currently being re-architected into a native C# Revit API Add-in for
+              enterprise performance and ribbon deployment.
+            </p>
+
+            <div class="code-preview reveal-up" aria-label="Architecture preview">
+              <div class="code-preview__bar">
+                <span></span><span></span><span></span>
+                <code>0 Zero.extension // pyRevit &rarr; C# Revit API</code>
+              </div>
+              <pre><code>// Target Architecture: Native C# IExternalCommand
+[Transaction(TransactionMode.Manual)]
+public class ModelAuditCommand : IExternalCommand
+{
+    // 1. Scan active Revit Document against CIC / BEP rules
+    // 2. Validate Naming, Shared Coordinates &amp; Parameter LOI
+    // 3. Export structured QA/QC report + AI issue summary
+}</code></pre>
+            </div>
+
+            <div class="lab-tags">
+              <span>pyRevit / IronPython</span>
+              <span>C# / .NET Revit API</span>
+              <span>AI Agent Workflows</span>
+              <span>QA/QC Automation</span>
+            </div>
+          </article>
+
+          <div class="lab-side-stack">
+            <article class="lab-card reveal-up" style="--stagger-delay: 0.1s">
+              <div class="lab-card__header">
+                <span class="mono-tag mono-tag--dark">WORKFLOW 01</span>
+                <span class="mono-label">AI + BIM</span>
+              </div>
+              <h3>Agentic BIM QA/QC &amp; Documentation</h3>
+              <p class="lab-card__desc">
+                Leveraging AI-assisted engineering (vibe coding + structured agent prompts) to rapidly
+                prototype Revit utilities, parse clash reports, and standardize BEP compliance checks.
+              </p>
+            </article>
+
+            <article class="lab-card reveal-up" style="--stagger-delay: 0.18s">
+              <div class="lab-card__header">
+                <span class="mono-tag mono-tag--dark">WORKFLOW 02</span>
+                <span class="mono-label">FDE MINDSET</span>
+              </div>
+              <h3>Field-to-Code Problem Solving</h3>
+              <p class="lab-card__desc">
+                Sitting directly inside real Hong Kong infrastructure and building delivery teams—identifying
+                friction in model coordination and shipping tailored software tools directly to engineers.
+              </p>
+            </article>
+
+            <!-- Tool UI Plate -->
+            <div class="plate-frame reveal-up" style="--stagger-delay: 0.24s; aspect-ratio: 16/10; border-color: rgba(255,255,255,0.14); background: #181C22;">
+              <img src="./assets/lab-zero-extension.svg" alt="0 Zero.extension pyRevit &amp; C# Revit API UI" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-contact">
+        <div>
+          <span class="section-eyebrow">Contact &amp; Dossier Export</span>
+          <p class="footer-contact__title">YOUR NAME — Senior BIM Engineer · BIM + AI + FDE</p>
+        </div>
+        <div class="footer-contact__links">
+          <span>your.email@example.com</span>
+          <span class="meta-sep">/</span>
+          <span>Hong Kong &amp; Malaysia</span>
+          <span class="meta-sep">/</span>
+          <span>LinkedIn · GitHub [Edit in index.html]</span>
+        </div>
+      </div>
+      <div class="footer-inner">
+        <span class="mono-label">&copy; 2026 YOUR NAME — BIM + AI + FDE PORTFOLIO</span>
+        <span class="mono-label">WEB DOSSIER &amp; A3 LANDSCAPE PDF READY</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PROJECT DOSSIER MODAL / DRAWER -->
+  <div class="modal-backdrop" id="projectModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-sheet">
+      <div class="modal-topbar">
+        <span class="mono-label" id="modalCode">PRJ-01</span>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Close project dossier">
+          ESC / CLOSE &times;
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <script src="./data/projects.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

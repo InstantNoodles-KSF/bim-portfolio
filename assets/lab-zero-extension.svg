@@ -1,0 +1,37 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#181C22"/>
+  <rect x="30" y="30" width="740" height="440" rx="6" fill="#222730" stroke="#343B48"/>
+  <!-- Revit Ribbon Mockup -->
+  <rect x="30" y="30" width="740" height="36" rx="6" fill="#2B313C"/>
+  <text x="52" y="53" font-family="monospace" font-size="12" font-weight="bold" fill="#F6AD55">AUTODESK REVIT // 0 Zero.extension</text>
+  <text x="620" y="53" font-family="monospace" font-size="10" fill="#68D391">pyRevit -&gt; C# API</text>
+  <!-- Ribbon Buttons -->
+  <g font-family="monospace" font-size="10" text-anchor="middle">
+    <rect x="52" y="84" width="128" height="74" rx="4" fill="#2D3440" stroke="#4A5568"/>
+    <text x="116" y="114" fill="#FFFFFF" font-weight="bold">BATCH QA</text>
+    <text x="116" y="136" fill="#A0AEC0">LOD-I Audit</text>
+    <rect x="194" y="84" width="128" height="74" rx="4" fill="#2D3440" stroke="#4A5568"/>
+    <text x="258" y="114" fill="#FFFFFF" font-weight="bold">SHEET GEN</text>
+    <text x="258" y="136" fill="#A0AEC0">Auto Viewports</text>
+    <rect x="336" y="84" width="128" height="74" rx="4" fill="#2D3440" stroke="#4A5568"/>
+    <text x="400" y="114" fill="#FFFFFF" font-weight="bold">CLASH TAG</text>
+    <text x="400" y="136" fill="#A0AEC0">Navis Sync</text>
+    <rect x="478" y="84" width="128" height="74" rx="4" fill="#2D3440" stroke="#C84B31"/>
+    <text x="542" y="114" fill="#FBD38D" font-weight="bold">AI AGENT</text>
+    <text x="542" y="136" fill="#A0AEC0">Rule Copilot</text>
+    <rect x="620" y="84" width="128" height="74" rx="4" fill="#2D3440" stroke="#4A5568"/>
+    <text x="684" y="114" fill="#FFFFFF" font-weight="bold">CDE PUSH</text>
+    <text x="684" y="136" fill="#A0AEC0">ISO 19650</text>
+  </g>
+  <!-- Console Output -->
+  <rect x="52" y="182" width="696" height="250" rx="4" fill="#12151A" stroke="#2D3440"/>
+  <g font-family="monospace" font-size="11" fill="#CBD5E0">
+    <text x="72" y="214" fill="#68D391">&gt; [0 Zero.extension] Initializing C# IExternalCommand...</text>
+    <text x="72" y="242">&gt; Scanning 1,482 structural &amp; MEP elements for LOD-I compliance</text>
+    <text x="72" y="270">&gt; Checked HK1980 shared coordinates: MATCHED (0.000m offset)</text>
+    <text x="72" y="298">&gt; Auto-populated 318 missing asset classification parameters</text>
+    <text x="72" y="326">&gt; Generated 24 coordinated sheets + NWC export in 4.2s</text>
+    <text x="72" y="354" fill="#F6AD55">&gt; QA/QC Summary: 0 Critical Errors | Ready for CDE Submission</text>
+  </g>
+  <text x="52" y="454" font-family="monospace" font-size="10" fill="#718096">FIG LAB-01 // PYREVIT &amp; C# REVIT API PRODUCTIVITY SUITE</text>
+</svg>

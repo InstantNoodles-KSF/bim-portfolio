@@ -1,0 +1,20 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <rect width="800" height="500" fill="#F5F5F5"/>
+  <rect x="40" y="35" width="720" height="430" fill="#FFFFFF" stroke="#D9D9D9"/>
+  <!-- Cut-and-cover station box isometric -->
+  <g stroke="#2D3748" stroke-width="1.8" fill="none">
+    <polygon points="120,160 560,70 680,145 240,235" fill="#EDF2F7"/>
+    <polygon points="120,160 240,235 240,395 120,320" fill="#CBD5E0"/>
+    <polygon points="240,235 680,145 680,305 240,395" fill="#E2E8F0"/>
+    <!-- Concourse & Platform Slabs -->
+    <line x1="240" y1="315" x2="680" y2="225" stroke="#4A5568" stroke-width="2.5"/>
+    <!-- TBM Tunnel Bore -->
+    <ellipse cx="180" cy="325" rx="28" ry="38" fill="#1A202C"/>
+    <ellipse cx="620" cy="245" rx="28" ry="38" fill="#4A5568"/>
+  </g>
+  <!-- MEP Chilled Water & ECS Ducts -->
+  <path d="M260 265 L650 185" stroke="#2B6CB0" stroke-width="4"/>
+  <path d="M260 280 L650 200" stroke="#C84B31" stroke-width="4"/>
+  <text x="64" y="72" font-family="monospace" font-size="11" font-weight="bold" fill="#1A202C">TRANSIT STATION // CUT-AND-COVER BOX &amp; TUNNEL INTERFACE</text>
+  <text x="64" y="445" font-family="monospace" font-size="10" fill="#718096">FIG 06-A // FEDERATED STATION BOX &amp; ECS/MEP CORRIDOR (SAMPLE SHOWCASE)</text>
+</svg>

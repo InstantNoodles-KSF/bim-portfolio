@@ -1,0 +1,60 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <rect width="800" height="600" fill="#F5F5F5"/>
+  <g stroke="#E0E0E0" stroke-width="1">
+    <line x1="40" y1="60" x2="760" y2="60"/><line x1="40" y1="540" x2="760" y2="540"/>
+    <line x1="40" y1="60" x2="40" y2="540"/><line x1="760" y1="60" x2="760" y2="540"/>
+    <line x1="480" y1="60" x2="480" y2="540"/>
+  </g>
+  <!-- Structural Plan Grid -->
+  <g stroke="#B8C4CC" stroke-width="0.8" stroke-dasharray="6,4">
+    <line x1="90" y1="110" x2="90" y2="490"/><line x1="190" y1="110" x2="190" y2="490"/>
+    <line x1="290" y1="110" x2="290" y2="490"/><line x1="390" y1="110" x2="390" y2="490"/>
+    <line x1="70" y1="150" x2="430" y2="150"/><line x1="70" y1="270" x2="430" y2="270"/>
+    <line x1="70" y1="390" x2="430" y2="390"/>
+  </g>
+  <!-- Structural Walls & Columns -->
+  <g fill="#2D3748" stroke="#1A202C" stroke-width="1.5">
+    <rect x="85" y="145" width="310" height="12" fill="#4A5568"/>
+    <rect x="85" y="385" width="310" height="12" fill="#4A5568"/>
+    <rect x="85" y="145" width="12" height="252" fill="#4A5568"/>
+    <rect x="383" y="145" width="12" height="252" fill="#4A5568"/>
+    <rect x="184" y="264" width="12" height="12"/><rect x="284" y="264" width="12" height="12"/>
+  </g>
+  <!-- MEP / Tunnel Interface Overlay -->
+  <g fill="none" stroke="#C84B31" stroke-width="2.5">
+    <path d="M120 200 H360 V340 H220"/>
+  </g>
+  <g fill="none" stroke="#2B6CB0" stroke-width="2.5">
+    <path d="M120 220 H330 V310 H140"/>
+  </g>
+  <!-- Dimension Lines -->
+  <g stroke="#718096" stroke-width="1">
+    <line x1="90" y1="125" x2="390" y2="125"/>
+    <line x1="90" y1="120" x2="90" y2="130"/><line x1="190" y1="120" x2="190" y2="130"/>
+    <line x1="290" y1="120" x2="290" y2="130"/><line x1="390" y1="120" x2="390" y2="130"/>
+  </g>
+  <text x="90" y="102" font-family="monospace" font-size="11" fill="#4A5568">A</text>
+  <text x="190" y="102" font-family="monospace" font-size="11" fill="#4A5568">B</text>
+  <text x="290" y="102" font-family="monospace" font-size="11" fill="#4A5568">C</text>
+  <text x="390" y="102" font-family="monospace" font-size="11" fill="#4A5568">D</text>
+  <!-- Right Panel: QA Audit Matrix -->
+  <text x="505" y="100" font-family="monospace" font-size="12" font-weight="bold" fill="#1A202C">HY/2019/13 // QA AUDIT</text>
+  <g font-family="monospace" font-size="10" fill="#2D3748">
+    <rect x="505" y="120" width="230" height="36" fill="#FFFFFF" stroke="#CBD5E0"/>
+    <text x="518" y="142">EMSD BIM STD (LOD-I)</text><text x="690" y="142" fill="#2F855A" font-weight="bold">PASS</text>
+    <rect x="505" y="168" width="230" height="36" fill="#FFFFFF" stroke="#CBD5E0"/>
+    <text x="518" y="190">HyD BRIDGE/TUNNEL</text><text x="690" y="190" fill="#2F855A" font-weight="bold">PASS</text>
+    <rect x="505" y="216" width="230" height="36" fill="#FFFFFF" stroke="#CBD5E0"/>
+    <text x="518" y="238">ArchSD ARCH SDM</text><text x="690" y="238" fill="#2F855A" font-weight="bold">PASS</text>
+    <rect x="505" y="264" width="230" height="36" fill="#FFFFFF" stroke="#CBD5E0"/>
+    <text x="518" y="286">5D QTO LINKAGE</text><text x="690" y="286" fill="#2F855A" font-weight="bold">100%</text>
+    <rect x="505" y="312" width="230" height="36" fill="#FFFFFF" stroke="#CBD5E0"/>
+    <text x="518" y="334">CLASH RESOLUTION</text><text x="690" y="334" fill="#2F855A" font-weight="bold">0 ERR</text>
+  </g>
+  <rect x="505" y="380" width="230" height="120" fill="#EDF2F7" stroke="#CBD5E0"/>
+  <text x="520" y="408" font-family="monospace" font-size="10" fill="#4A5568">DELIVERABLE: 4 BUILDINGS</text>
+  <text x="520" y="430" font-family="monospace" font-size="10" fill="#4A5568">ADMIN + 3 VENT BLDGS</text>
+  <text x="520" y="452" font-family="monospace" font-size="10" fill="#4A5568">AS-BUILT LOD-G / LOD-I</text>
+  <text x="520" y="474" font-family="monospace" font-size="10" fill="#C84B31">CDE VERIFIED</text>
+  <text x="60" y="520" font-family="monospace" font-size="10" fill="#718096">FIG 01-C // 2D STRUCTURAL EXTRACTION &amp; MULTI-AUTHORITY COMPLIANCE</text>
+</svg>
